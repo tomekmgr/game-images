@@ -1,0 +1,590 @@
+[
+  {
+    "text": "dom",
+    "image": "image1.jpeg"
+  },
+  {
+    "text": "kot",
+    "image": "image2.jpeg"
+  },
+  {
+    "text": "pies",
+    "image": "image3.jpeg"
+  },
+  {
+    "text": "las",
+    "image": "image4.jpeg"
+  },
+  {
+    "text": "nos",
+    "image": "image5.jpeg"
+  },
+  {
+    "text": "rok",
+    "image": "image6.jpeg"
+  },
+  {
+    "text": "sok",
+    "image": "image7.jpeg"
+  },
+  {
+    "text": "mak",
+    "image": "image8.jpeg"
+  },
+  {
+    "text": "lek",
+    "image": "image9.jpeg"
+  },
+  {
+    "text": "lis",
+    "image": "image10.jpeg"
+  },
+  {
+    "text": "ul",
+    "image": "image11.jpeg"
+  },
+  {
+    "text": "oko",
+    "image": "image12.jpeg"
+  },
+  {
+    "text": "bar",
+    "image": "image13.jpeg"
+  },
+  {
+    "text": "pi\u0142ka",
+    "image": "image14.jpeg"
+  },
+  {
+    "text": "dym",
+    "image": "image15.jpeg"
+  },
+  {
+    "text": "sen",
+    "image": "image16.jpeg"
+  },
+  {
+    "text": "cel",
+    "image": "image17.jpeg"
+  },
+  {
+    "text": "w\u0105\u017c",
+    "image": "image18.jpeg"
+  },
+  {
+    "text": "rak",
+    "image": "image19.jpeg"
+  },
+  {
+    "text": "mur",
+    "image": "image20.jpeg"
+  },
+  {
+    "text": "pas",
+    "image": "image21.jpeg"
+  },
+  {
+    "text": "z\u0105b",
+    "image": "image22.jpeg"
+  },
+  {
+    "text": "koc",
+    "image": "image23.jpeg"
+  },
+  {
+    "text": "koza",
+    "image": "image24.jpeg"
+  },
+  {
+    "text": "bicz",
+    "image": "image25.jpeg"
+  },
+  {
+    "text": "huk",
+    "image": "image26.jpeg"
+  },
+  {
+    "text": "\u017cal",
+    "image": "image27.jpeg"
+  },
+  {
+    "text": "p\u00f3\u0142",
+    "image": "image28.jpeg"
+  },
+  {
+    "text": "lud",
+    "image": "image29.jpeg"
+  },
+  {
+    "text": "gryf",
+    "image": "image30.jpeg"
+  },
+  {
+    "text": "mama",
+    "image": "image31.jpeg"
+  },
+  {
+    "text": "tata",
+    "image": "image32.jpeg"
+  },
+  {
+    "text": "koty",
+    "image": "image33.jpeg"
+  },
+  {
+    "text": "r\u0119ka",
+    "image": "image34.jpeg"
+  },
+  {
+    "text": "noga",
+    "image": "image35.jpeg"
+  },
+  {
+    "text": "g\u0142os",
+    "image": "image36.jpeg"
+  },
+  {
+    "text": "okno",
+    "image": "image37.jpeg"
+  },
+  {
+    "text": "st\u00f3\u0142",
+    "image": "image38.jpeg"
+  },
+  {
+    "text": "kran",
+    "image": "image39.jpeg"
+  },
+  {
+    "text": "park",
+    "image": "image40.jpeg"
+  },
+  {
+    "text": "blok",
+    "image": "image41.jpeg"
+  },
+  {
+    "text": "most",
+    "image": "image42.jpeg"
+  },
+  {
+    "text": "zima",
+    "image": "image43.jpeg"
+  },
+  {
+    "text": "lato",
+    "image": "image44.jpeg"
+  },
+  {
+    "text": "fala",
+    "image": "image45.jpeg"
+  },
+  {
+    "text": "dama",
+    "image": "image46.jpeg"
+  },
+  {
+    "text": "kasa",
+    "image": "image47.jpeg"
+  },
+  {
+    "text": "mapa",
+    "image": "image48.jpeg"
+  },
+  {
+    "text": "smok",
+    "image": "image49.jpeg"
+  },
+  {
+    "text": "kosa",
+    "image": "image50.jpeg"
+  },
+  {
+    "text": "woda",
+    "image": "image51.jpeg"
+  },
+  {
+    "text": "buty",
+    "image": "image52.jpeg"
+  },
+  {
+    "text": "ryba",
+    "image": "image53.jpeg"
+  },
+  {
+    "text": "drzwi",
+    "image": "image54.jpeg"
+  },
+  {
+    "text": "kura",
+    "image": "image55.jpeg"
+  },
+  {
+    "text": "p\u0142ot",
+    "image": "image56.jpeg"
+  },
+  {
+    "text": "kino",
+    "image": "image57.jpeg"
+  },
+  {
+    "text": "rower",
+    "image": "image58.jpeg"
+  },
+  {
+    "text": "miska",
+    "image": "image59.jpeg"
+  },
+  {
+    "text": "kubek",
+    "image": "image60.jpeg"
+  },
+  {
+    "text": "pi\u0142ka",
+    "image": "image61.jpeg"
+  },
+  {
+    "text": "kreda",
+    "image": "image62.jpeg"
+  },
+  {
+    "text": "zebra",
+    "image": "image63.jpeg"
+  },
+  {
+    "text": "obiad",
+    "image": "image64.jpeg"
+  },
+  {
+    "text": "basen",
+    "image": "image65.jpeg"
+  },
+  {
+    "text": "nauka",
+    "image": "image66.jpeg"
+  },
+  {
+    "text": "robot",
+    "image": "image67.jpeg"
+  },
+  {
+    "text": "\u015bnieg",
+    "image": "image68.jpeg"
+  },
+  {
+    "text": "chleb",
+    "image": "image69.jpeg"
+  },
+  {
+    "text": "torba",
+    "image": "image70.jpeg"
+  },
+  {
+    "text": "zegar",
+    "image": "image71.jpeg"
+  },
+  {
+    "text": "kamyk",
+    "image": "image72.jpeg"
+  },
+  {
+    "text": "peron",
+    "image": "image73.jpeg"
+  },
+  {
+    "text": "komin",
+    "image": "image74.jpeg"
+  },
+  {
+    "text": "obraz",
+    "image": "image75.jpeg"
+  },
+  {
+    "text": "lalka",
+    "image": "image76.jpeg"
+  },
+  {
+    "text": "medal",
+    "image": "image77.jpeg"
+  },
+  {
+    "text": "cisza",
+    "image": "image78.jpeg"
+  },
+  {
+    "text": "ha\u0142as",
+    "image": "image79.jpeg"
+  },
+  {
+    "text": "farba",
+    "image": "image80.jpeg"
+  },
+  {
+    "text": "\u017cabka",
+    "image": "image81.jpeg"
+  },
+  {
+    "text": "sanki",
+    "image": "image82.jpeg"
+  },
+  {
+    "text": "guzik",
+    "image": "image83.jpeg"
+  },
+  {
+    "text": "bajka",
+    "image": "image84.jpeg"
+  },
+  {
+    "text": "owoc",
+    "image": "image85.jpeg"
+  },
+  {
+    "text": "wagon",
+    "image": "image86.jpeg"
+  },
+  {
+    "text": "dywan",
+    "image": "image87.jpeg"
+  },
+  {
+    "text": "szko\u0142a",
+    "image": "image88.jpeg"
+  },
+  {
+    "text": "jab\u0142ko",
+    "image": "image89.jpeg"
+  },
+  {
+    "text": "wtorek",
+    "image": "image90.jpeg"
+  },
+  {
+    "text": "zeszyt",
+    "image": "image91.jpeg"
+  },
+  {
+    "text": "kredki",
+    "image": "image92.jpeg"
+  },
+  {
+    "text": "plecak",
+    "image": "image93.jpeg"
+  },
+  {
+    "text": "kanapa",
+    "image": "image94.jpeg"
+  },
+  {
+    "text": "pi\u0142karz",
+    "image": "image95.jpeg"
+  },
+  {
+    "text": "kotlet",
+    "image": "image96.jpeg"
+  },
+  {
+    "text": "delfin",
+    "image": "image97.jpeg"
+  },
+  {
+    "text": "ogr\u00f3d",
+    "image": "image98.jpeg"
+  },
+  {
+    "text": "tablet",
+    "image": "image99.jpeg"
+  },
+  {
+    "text": "ksi\u0119\u017cyc",
+    "image": "image100.jpeg"
+  },
+  {
+    "text": "spacer",
+    "image": "image101.jpeg"
+  },
+  {
+    "text": "zabawa",
+    "image": "image102.jpeg"
+  },
+  {
+    "text": "budzik",
+    "image": "image103.jpeg"
+  },
+  {
+    "text": "balkon",
+    "image": "image104.jpeg"
+  },
+  {
+    "text": "laptop",
+    "image": "image105.jpeg"
+  },
+  {
+    "text": "trener",
+    "image": "image106.jpeg"
+  },
+  {
+    "text": "rycerz",
+    "image": "image107.jpeg"
+  },
+  {
+    "text": "murarz",
+    "image": "image108.jpeg"
+  },
+  {
+    "text": "ba\u0142wan",
+    "image": "image109.jpeg"
+  },
+  {
+    "text": "\u015bwieca",
+    "image": "image110.jpeg"
+  },
+  {
+    "text": "kromka",
+    "image": "image111.jpeg"
+  },
+  {
+    "text": "paj\u0105k",
+    "image": "image112.jpeg"
+  },
+  {
+    "text": "cukier",
+    "image": "image113.jpeg"
+  },
+  {
+    "text": "ksi\u0119ga",
+    "image": "image114.jpeg"
+  },
+  {
+    "text": "ziemia",
+    "image": "image115.jpeg"
+  },
+  {
+    "text": "statek",
+    "image": "image116.jpeg"
+  },
+  {
+    "text": "motyl",
+    "image": "image117.jpeg"
+  },
+  {
+    "text": "ksi\u0105\u017cka",
+    "image": "image118.jpeg"
+  },
+  {
+    "text": "wakacje",
+    "image": "image119.jpeg"
+  },
+  {
+    "text": "przygoda",
+    "image": "image120.jpeg"
+  },
+  {
+    "text": "rowerek",
+    "image": "image121.jpeg"
+  },
+  {
+    "text": "plecaki",
+    "image": "image122.jpeg"
+  },
+  {
+    "text": "zeszyty",
+    "image": "image123.jpeg"
+  },
+  {
+    "text": "boisko",
+    "image": "image124.jpeg"
+  },
+  {
+    "text": "stadion",
+    "image": "image125.jpeg"
+  },
+  {
+    "text": "autobus",
+    "image": "image126.jpeg"
+  },
+  {
+    "text": "kolega",
+    "image": "image127.jpeg"
+  },
+  {
+    "text": "zabawka",
+    "image": "image128.jpeg"
+  },
+  {
+    "text": "muzyka",
+    "image": "image129.jpeg"
+  },
+  {
+    "text": "pejza\u017c",
+    "image": "image130.jpeg"
+  },
+  {
+    "text": "akwarium",
+    "image": "image131.jpeg"
+  },
+  {
+    "text": "pingwin",
+    "image": "image132.jpeg"
+  },
+  {
+    "text": "trampki",
+    "image": "image133.jpeg"
+  },
+  {
+    "text": "dru\u017cyna",
+    "image": "image134.jpeg"
+  },
+  {
+    "text": "tornado",
+    "image": "image135.jpeg"
+  },
+  {
+    "text": "kominek",
+    "image": "image136.jpeg"
+  },
+  {
+    "text": "pojazdy",
+    "image": "image137.jpeg"
+  },
+  {
+    "text": "kapitan",
+    "image": "image138.jpeg"
+  },
+  {
+    "text": "marynarz",
+    "image": "image139.jpeg"
+  },
+  {
+    "text": "harcerz",
+    "image": "image140.jpeg"
+  },
+  {
+    "text": "ognisko",
+    "image": "image141.jpeg"
+  },
+  {
+    "text": "planeta",
+    "image": "image142.jpeg"
+  },
+  {
+    "text": "biblioteka",
+    "image": "image143.jpeg"
+  },
+  {
+    "text": "laleczka",
+    "image": "image144.jpeg"
+  },
+  {
+    "text": "tornister",
+    "image": "image145.jpeg"
+  },
+  {
+    "text": "wulkany",
+    "image": "image146.jpeg"
+  },
+  {
+    "text": "skarbiec",
+    "image": "image147.jpeg"
+  }
+]
